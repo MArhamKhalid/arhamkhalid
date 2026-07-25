@@ -8,14 +8,14 @@ export default function Footer() {
 
             <div className="img-social">
                 <div className="footer-img">
-                    <img src="./asessts/img/logo_black_transparent.png" className="footer-logo logos"/>
+                    <img src="./asessts/img/logo_black_transparent.png" alt='footer logo' className="footer-logo logos"/>
                     <p><b>Lorem ipsum dolor, sit amet consectetur adipisicing elit.<br/> Ipsa sit obcaecati libero quam et veritatis commodi.</b></p>
                 </div>
                 <div className="social">
-                    <a href="https://www.linkedin.com/in/arhamkhalid2003/" target="_blank"><i className='bx bxl-linkedin' ></i></a>
-                    <a href="/" target="_blank"><i className='bx bxl-instagram-alt' ></i></a>
-                    <a href="https://www.facebook.com/" target="_blank"><i className='bx bxl-facebook' ></i></a>
-                    <a href="https://github.com/arhamk12" target="_blank"><i className='bx bxl-github' ></i></a>
+                    <a href="https://www.linkedin.com/in/arhamkhalid2003/" ><i className='bx bxl-linkedin' ></i></a>
+                    <a href="/" ><i className='bx bxl-instagram-alt' ></i></a>
+                    <a href="https://www.facebook.com/"><i className='bx bxl-facebook' ></i></a>
+                    <a href="https://github.com/arhamk12" ><i className='bx bxl-github' ></i></a>
                 </div>
             </div>
 
