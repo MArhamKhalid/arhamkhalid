@@ -5,6 +5,8 @@ export default function Footer() {
     <>
     <footer className="footer">
         <div className="footer-section">
+            <div>
+                
 
             <div className="img-social">
                 <div className="footer-img">
@@ -50,6 +52,7 @@ export default function Footer() {
                 </div>
             </div>
 
+            </div>
 
         </div>
         <div className="copyright">

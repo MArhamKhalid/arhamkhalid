@@ -30,17 +30,17 @@ body{
     cursor: pointer;
 }
 :root{
-    --bg-color: #080808;
+    /* --bg-color: #080808;
     --second-bg-color: #131313;
     --text-color: white;
     --main-color: #ffd908;
-    --gradient-color: linear-gradient(to right, #d4af37, #fff, #d4af37);
+    --gradient-color: linear-gradient(to right, #d4af37, #fff, #d4af37); */
     
-    /* --bg-color: #fafafa;
+    --bg-color: #fafafa;
     --second-bg-color: #e1e1e1;
-    --text-color: linear-gradient(52deg,rgba(35, 34, 34, 1) 0%, rgba(38, 38, 38, 1) 50%, rgba(136, 137, 139, 1) 100%); ; */
+    --text-color: linear-gradient(52deg,rgba(35, 34, 34, 1) 0%, rgba(38, 38, 38, 1) 50%, rgba(136, 137, 139, 1) 100%); ;
     /*linear-gradient(52deg, #9879F7 0%, #BBDCFF 30%, #C3DCFA 70%, #CF76E0 100%)*/
-    /* --main-color: orangered;  */
+    --main-color: orangered; 
     /* --style-color: linear-gradient(90deg,rgba(144, 42, 155, 1) 0%, rgba(199, 87, 87, 1) 50%, rgba(237, 83, 83, 1) 100%);; */
 }
   
@@ -352,7 +352,7 @@ span{
     position: absolute;
     width: 330px;
     /* background-image: linear-gradient(180deg, rgb(0, 183, 255), rgb(255, 48, 255)); */
-    background: var(--gradient-color);
+    background: var(--main-color);
     /* box-shadow: 0 0 25px var(--main-color); */
 
     height: 130%;
@@ -380,7 +380,7 @@ span{
     position: absolute;
     width: 900px;
     /* background-image: linear-gradient(180deg, rgb(0, 183, 255), rgb(255, 48, 255)); */
-    background: var(--gradient-color);
+    background: var(--main-color);
     /* box-shadow: 0 0 25px var(--main-color); */
 
     height: 50%;
@@ -446,7 +446,7 @@ span{
 .btn{
     display: inline-block;
     padding: 1rem 2.8rem;
-    background: var(--gradient-color);
+    background: var(--main-color);
     box-shadow: 0 0 25px var(--main-color);
     border-radius: 4rem;
     font-size: 1.6rem;
@@ -681,7 +681,7 @@ span{
     /* position: relative; */
  }
 .progress-bar .progress{
-    background: var(--gradient-color);
+    background: var(--main-color);
     width: 0%;
     height: 100%;
     /* background: blue;  */
@@ -826,11 +826,11 @@ span{
 }
 @keyframes glow {
     0%{
-        background: var(--gradient-color);
+        background: var(--main-color);
         box-shadow: none;
     }
     100%{
-        background: var(--gradient-color);
+        background: var(--main-color);
         box-shadow: 0 0 8px var(--main-color);
     }
 }
